@@ -2,10 +2,7 @@
 
 Third-year B.Tech student in Computer Science & AI at Amrita School of Engineering, Bangalore. I build AI systems end to end: retrieval, agents, and the web apps and infrastructure around them. Currently looking for **Summer 2027 software and AI engineering internships**.
 
-**AWS Certified Cloud Practitioner** · Winner, Think Run Debug Hackathon (IEEE CSI Amrita) · Winner, Algomenia Coding Contest (ACM)
-
-## Featured projects
-
+**AWS Certified Cloud Practitioner**
 | Project | What it does | Built with |
 |---|---|---|
 | [**AgriAgent**](https://github.com/paramesh502/agri-agent) | Agentic AI copilot for Indian farmers: crop Q&A over ICAR/KVK documents, leaf-disease diagnosis, weather-based spray advice and live mandi prices | LangGraph, FastAPI, ChromaDB, PostgreSQL, Next.js, Docker |
